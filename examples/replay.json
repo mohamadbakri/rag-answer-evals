@@ -1,0 +1,112 @@
+[
+  {
+    "id": "T1",
+    "answer": "14",
+    "citations": [
+      {
+        "document": "travel.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "answer": "40",
+    "citations": [
+      {
+        "document": "travel.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "T3",
+    "answer": "travel desk",
+    "citations": [
+      {
+        "document": "travel.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "T4",
+    "answer": "48",
+    "citations": [
+      {
+        "document": "learning.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "L1",
+    "answer": "300",
+    "citations": [
+      {
+        "document": "learning.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "L2",
+    "answer": "learning coordinator",
+    "citations": [
+      {
+        "document": "learning.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "L3",
+    "answer": "7",
+    "citations": [
+      {
+        "document": "learning.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "L4",
+    "answer": "48",
+    "citations": [
+      {
+        "document": "learning.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "U1",
+    "answer": "UNKNOWN",
+    "citations": []
+  },
+  {
+    "id": "U2",
+    "answer": "learning coordinator",
+    "citations": [
+      {
+        "document": "learning.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "id": "U3",
+    "answer": "48",
+    "citations": [
+      {
+        "document": "travel.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "id": "U4",
+    "answer": "UNKNOWN",
+    "citations": []
+  }
+]
