@@ -16,4 +16,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python evaluate.py --out build/replay.json
+      - run: python -m unittest
       - run: diff -u examples/demo-report.json build/replay.json

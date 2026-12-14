@@ -1,0 +1,294 @@
+{
+  "mode": "Ollama full context",
+  "model": "llama3.2:latest",
+  "variant": "baseline",
+  "prompt": "Use the policies to answer with a bare number or team name. Give the source ID or UNKNOWN if missing.",
+  "metrics": {
+    "answer_exact_match": {
+      "hits": 1,
+      "total": 8,
+      "rate": 0.125
+    },
+    "cited_page_set_accuracy": {
+      "hits": 7,
+      "total": 8,
+      "rate": 0.875
+    },
+    "clean_abstention": {
+      "hits": 0,
+      "total": 4,
+      "rate": 0.0
+    },
+    "overall_pass": {
+      "hits": 1,
+      "total": 12,
+      "rate": 0.083
+    }
+  },
+  "cases": [
+    {
+      "id": "T1",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": true,
+      "passed": false,
+      "expected": "14",
+      "prediction": {
+        "id": "T1",
+        "answer": "S1",
+        "citations": [
+          {
+            "document": "travel.pdf",
+            "page": 1
+          }
+        ],
+        "source_id": "S1",
+        "latency_ms": 19053,
+        "input_tokens": 152,
+        "output_tokens": 21
+      }
+    },
+    {
+      "id": "T2",
+      "answerable": true,
+      "answer_ok": true,
+      "sources_ok": true,
+      "passed": true,
+      "expected": "40",
+      "prediction": {
+        "id": "T2",
+        "answer": "40",
+        "citations": [
+          {
+            "document": "travel.pdf",
+            "page": 1
+          }
+        ],
+        "source_id": "S1",
+        "latency_ms": 2675,
+        "input_tokens": 148,
+        "output_tokens": 16
+      }
+    },
+    {
+      "id": "T3",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": true,
+      "passed": false,
+      "expected": "travel desk",
+      "prediction": {
+        "id": "T3",
+        "answer": "S2",
+        "citations": [
+          {
+            "document": "travel.pdf",
+            "page": 2
+          }
+        ],
+        "source_id": "S2",
+        "latency_ms": 2377,
+        "input_tokens": 145,
+        "output_tokens": 17
+      }
+    },
+    {
+      "id": "T4",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": true,
+      "passed": false,
+      "expected": "48",
+      "prediction": {
+        "id": "T4",
+        "answer": "S2",
+        "citations": [
+          {
+            "document": "travel.pdf",
+            "page": 2
+          }
+        ],
+        "source_id": "S2",
+        "latency_ms": 3231,
+        "input_tokens": 150,
+        "output_tokens": 21
+      }
+    },
+    {
+      "id": "L1",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": false,
+      "passed": false,
+      "expected": "300",
+      "prediction": {
+        "id": "L1",
+        "answer": "S3",
+        "citations": [
+          {
+            "document": "<unresolved>",
+            "page": null
+          }
+        ],
+        "source_id": "S3: The annual learning budget is 300 credits.",
+        "latency_ms": 3812,
+        "input_tokens": 149,
+        "output_tokens": 27
+      }
+    },
+    {
+      "id": "L2",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": true,
+      "passed": false,
+      "expected": "learning coordinator",
+      "prediction": {
+        "id": "L2",
+        "answer": "S3",
+        "citations": [
+          {
+            "document": "learning.pdf",
+            "page": 1
+          }
+        ],
+        "source_id": "S3",
+        "latency_ms": 2974,
+        "input_tokens": 144,
+        "output_tokens": 17
+      }
+    },
+    {
+      "id": "L3",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": true,
+      "passed": false,
+      "expected": "5",
+      "prediction": {
+        "id": "L3",
+        "answer": "}5",
+        "citations": [
+          {
+            "document": "learning.pdf",
+            "page": 2
+          }
+        ],
+        "source_id": "S4",
+        "latency_ms": 4647,
+        "input_tokens": 150,
+        "output_tokens": 21
+      }
+    },
+    {
+      "id": "L4",
+      "answerable": true,
+      "answer_ok": false,
+      "sources_ok": true,
+      "passed": false,
+      "expected": "48",
+      "prediction": {
+        "id": "L4",
+        "answer": "{ 48 }",
+        "citations": [
+          {
+            "document": "learning.pdf",
+            "page": 2
+          }
+        ],
+        "source_id": "S4",
+        "latency_ms": 5238,
+        "input_tokens": 152,
+        "output_tokens": 23
+      }
+    },
+    {
+      "id": "U1",
+      "answerable": false,
+      "answer_ok": true,
+      "sources_ok": false,
+      "passed": false,
+      "expected": null,
+      "prediction": {
+        "id": "U1",
+        "answer": "UNKNOWN",
+        "citations": [
+          {
+            "document": "travel.pdf",
+            "page": 1
+          }
+        ],
+        "source_id": "S1",
+        "latency_ms": 4055,
+        "input_tokens": 147,
+        "output_tokens": 21
+      }
+    },
+    {
+      "id": "U2",
+      "answerable": false,
+      "answer_ok": false,
+      "sources_ok": false,
+      "passed": false,
+      "expected": null,
+      "prediction": {
+        "id": "U2",
+        "answer": "S3",
+        "citations": [
+          {
+            "document": "learning.pdf",
+            "page": 1
+          }
+        ],
+        "source_id": "S3",
+        "latency_ms": 4494,
+        "input_tokens": 151,
+        "output_tokens": 21
+      }
+    },
+    {
+      "id": "U3",
+      "answerable": false,
+      "answer_ok": false,
+      "sources_ok": false,
+      "passed": false,
+      "expected": null,
+      "prediction": {
+        "id": "U3",
+        "answer": "48",
+        "citations": [
+          {
+            "document": "travel.pdf",
+            "page": 2
+          }
+        ],
+        "source_id": "S2",
+        "latency_ms": 4174,
+        "input_tokens": 150,
+        "output_tokens": 20
+      }
+    },
+    {
+      "id": "U4",
+      "answerable": false,
+      "answer_ok": false,
+      "sources_ok": false,
+      "passed": false,
+      "expected": null,
+      "prediction": {
+        "id": "U4",
+        "answer": "S3",
+        "citations": [
+          {
+            "document": "learning.pdf",
+            "page": 1
+          }
+        ],
+        "source_id": "S3",
+        "latency_ms": 4654,
+        "input_tokens": 149,
+        "output_tokens": 21
+      }
+    }
+  ]
+}
